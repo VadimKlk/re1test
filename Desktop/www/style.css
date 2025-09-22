@@ -1,0 +1,68 @@
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.card {
+  background-color: #ffffff;
+  max-width: 350px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.card__image {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.card__category {
+  color: #883AE1;
+  background-color: #E6D6FC;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 4px;
+  align-self: flex-start;
+}
+
+.card__date {
+  font-size: 12px;
+  color: #6C727F;
+}
+
+.card__title {
+  font-size: 18px;
+  font-weight: bold;
+  color: #20293A;
+  margin: 0;
+}
+
+.card__description {
+  font-size: 14px;
+  color: #6C727F;
+  line-height: 1.5;
+}
+
+.card__author {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.card__avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
